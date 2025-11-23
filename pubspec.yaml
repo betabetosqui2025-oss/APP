@@ -1,0 +1,57 @@
+name: application_lfarma
+description: "Aplicación de Farmacia con Flutter"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI y Utilidades
+  cupertino_icons: ^1.0.8
+  
+  # Navegación y Rutas
+  go_router: ^14.0.0
+  
+  # HTTP y API
+  http: ^1.1.0
+  dio: ^5.4.0
+
+    #  DEPENDENCIAS PARA UBICACIÓN
+  geolocator: ^11.0.1
+  permission_handler: ^11.0.1
+  geocoding: ^2.1.1
+  
+  # Estado y Persistencia
+  shared_preferences: ^2.2.2
+  provider: ^6.1.1
+  
+  # Formularios y Validación
+  flutter_form_builder: ^10.2.0
+  
+  # Utilidades
+  equatable: ^2.0.5
+  
+  # Carga de imágenes
+  cached_network_image: ^3.3.0
+
+  # ✅ NOTIFICACIONES (VERSIÓN CORREGIDA)
+  awesome_notifications: ^0.10.1
+  # firebase_messaging: ^14.7.0  # OPCIONAL - Comentado por ahora
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/images/icons/
+    - assets/images/illustrations/
